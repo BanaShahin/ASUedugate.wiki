@@ -1,8 +1,8 @@
 # Table of content
-1. [what is ASU edugate?](what-is-an-Edugate?)
-2. [How to login?]
-3. [main page]
-4. [submitting an assignment]
+1. [what is ASU edugate?](#What-is-an-Edugate)
+2. [How to login?](#How-to-login)
+3. [main page](#Main-page)
+4. [how to submit an assignment?](#how-to-submit-an-assignment)
 
 ***
 ***
