@@ -11,5 +11,5 @@ Edugate is an online learning environment where students can check their materia
 
 # How to login
 ### 1. enter the link in the search bar
-
-
+![](https://github.com/BanaShahin/ASUedugate/blob/main/New%20folder%20(20)/login1.PNG)
+### 2.
